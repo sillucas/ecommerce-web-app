@@ -9,7 +9,7 @@ Esse é um projeto para a disciplina de Desenvolvimento Front-End, ministrada pe
 Iury Tavares\
 João Paulo Pacheco\
 Lucas Fernandes Silva\
-Marcos Vinícius de Souza Oliveira\
+Marcos Vinícius de Souza Oliveira
 
 ## Estrutura do Projeto
 
